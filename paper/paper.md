@@ -87,7 +87,7 @@ TraitHorizon also supports linking objects to external viewers via URL columns (
 
 ![External URL integration linking a tubule to HistomicsUI for contextual visualization. In this example, the link to the DSA has been pre-configured so that clicking the “url” cell of a row (1) opened an external browser window displaying the target tubule centered in the DSA’s HistomicsUI viewer (2). \label{fig:5}](figures/Picture5.png)
 
-![Searching by exact value using a "Needs QC" indicator to isolate flagged tubules. Using the user-defined “Needs QC” indicator (where ‘1’ marks tubules flagged for quality control), we (1) clicked the magnifier icon, and (2) manually entered the flag value to search the dataset. (3) The subset highlighted tubules lacking lumens, as evidenced by low values across lumen-related features.\label{fig:6}(figures/Picture6.png)
+![Searching by exact value using a "Needs QC" indicator to isolate flagged tubules. Using the user-defined “Needs QC” indicator (where ‘1’ marks tubules flagged for quality control), we (1) clicked the magnifier icon, and (2) manually entered the flag value to search the dataset. (3) The subset highlighted tubules lacking lumens, as evidenced by low values across lumen-related features.\label{fig:6}](figures/Picture6.png)
 
 ![Sorting by `TBM_AREA` reveals a morphological gradient from thin to thickened basement membranes.\label{fig:7}](figures/Picture7.png)
 
@@ -101,11 +101,11 @@ No generative AI tools were used in the development of the TraitHorizon software
 
 # Acknowledgements
 
-Research reported in this publication was supported by: 
+Research reported in this publication was supported by the following:
 
-(1) The National Institutes of Health (NIH) supported this research under the following awards: R01LM013864 and R01DK118431.
-(2) The Nephrotic Syndrome Study Network (NEPTUNE) is part of the Rare Diseases Clinical Research Network (RDCRN) with programmatic support provided by the NIH, University of Michigan, NephCure, Alport Syndrome Foundation, and NEPTUNE Pre-Competitive Public-Private Partnership Platform (NP5) industry sponsors.
-(3) Additional support was also provided by NephCure and the Henry E. Haller, Jr. Foundation.
-(4) Funding for the CureGN consortium is provided by U24DK100845, U01DK100846, U01DK100876, U01DK100866, and U01DK100867 from the National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Patient recruitment is supported by NephCure. Dates of funding for the first phase of CureGN were 9/16/2013–5/31/2019. Dates of funding for the second phase of CureGN were 6/1/2019–5/31/2024. Dates of funding for the third phase of CureGN are 6/1/2024–5/31/2029.
+1. The National Institutes of Health (NIH) supported this research under awards R01LM013864 and R01DK118431.
+2. The Nephrotic Syndrome Study Network (NEPTUNE) is part of the Rare Diseases Clinical Research Network (RDCRN), with programmatic support provided by the NIH, University of Michigan, NephCure, Alport Syndrome Foundation, and NEPTUNE Pre-Competitive Public-Private Partnership Platform (NP5) industry sponsors.
+3. Additional support was provided by NephCure and the Henry E. Haller, Jr. Foundation.
+4. Funding for the CureGN consortium is provided by U24DK100845, U01DK100846, U01DK100876, U01DK100866, and U01DK100867 from the National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Patient recruitment is supported by NephCure. Dates of funding for the first phase of CureGN were 9/16/2013–5/31/2019. Dates of funding for the second phase of CureGN were 6/1/2019–5/31/2024. Dates of funding for the third phase of CureGN are 6/1/2024–5/31/2029.
 
 # References
