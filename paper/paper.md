@@ -83,9 +83,9 @@ We filtered tubules with high `TBM_THICK_MAX` by brushing the corresponding axis
 
 ![Joint filtering across (1) `TBM_THICK_MAX` and (2)`LUMEN_THICK_MAX` axes. Filter configurations can be exported (3) and reimported (4) as JSON for reproducibility.\label{fig:4}](figures/Picture4.png)
 
-TraitHorizon also supports linking objects to external viewers via URL columns (\autoref{fig:5}), exact-value search (\autoref{fig:6}), and sorting features within the data grid (\autoref{fig:7}). In our workflow, clicking a URL opened the corresponding tubule in HistomicsUI [@27] within the Digital Slide Archive [@28], enabling pathologists to assess tubules at every scale from the immediate tissue microenvironment to the whole-slide context.
+TraitHorizon also supports linking objects to external viewers via URL columns (\autoref{fig:5}), exact-value search (\autoref{fig:6}), and sorting features within the data grid (\autoref{fig:7}). In our workflow, clicking a URL opened the corresponding tubule in HistomicsUI viewer [@27] within the Digital Slide Archive [@28], enabling pathologists to assess tubules at every scale from the immediate tissue microenvironment to the whole-slide context.
 
-![External URL integration linking a tubule to HistomicsUI for contextual visualization. In this example, the link to the DSA has been pre-configured so that clicking the “url” cell of a row (1) opened an external browser window displaying the target tubule centered in the DSA’s HistomicsUI viewer (2). \label{fig:5}](figures/Picture5.png)
+![External URL integration linking a tubule to HistomicsUI for contextual visualization. In this example, clicking the “url” cell of a row (1) opened an external browser window displaying the target tubule centered in the Digital Slide Archive's HistomicsUI viewer (2). \label{fig:5}](figures/Picture5.png)
 
 ![Searching by exact value using a "Needs QC" indicator to isolate flagged tubules. Using the user-defined “Needs QC” indicator (where ‘1’ marks tubules flagged for quality control), we (1) clicked the magnifier icon, and (2) manually entered the flag value to search the dataset. (3) The subset highlighted tubules lacking lumens, as evidenced by low values across lumen-related features.\label{fig:6}](figures/Picture6.png)
 
