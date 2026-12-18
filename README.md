@@ -1,4 +1,6 @@
 # TraitHorizon
+[![DOI](https://joss.theoj.org/papers/10.21105/joss.10793/status.svg)](https://doi.org/10.21105/joss.10793)
+
 
 **TraitHorizon** is a Flask application designed for visualizing images alongside arbitrary numerical features. It combines a parallel coordinate plot with a data table to provide an interactive interface for exploring your data.
 
